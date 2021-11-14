@@ -9,3 +9,5 @@ The Castle Library Quake map has been finished and can be found in the [Releases
 ![](https://static.wixstatic.com/media/a9c9aa_ed9bc8efedd74f869a1e01a037b069b5~mv2.jpg/v1/fill/w_802,h_600,al_c,q_90/a9c9aa_ed9bc8efedd74f869a1e01a037b069b5~mv2.webp)
 
 ![](https://static.wixstatic.com/media/a9c9aa_e434e70aaad04f64ba7990e3dd2e49a7~mv2.jpg/v1/fill/w_800,h_597,al_c,q_90/a9c9aa_e434e70aaad04f64ba7990e3dd2e49a7~mv2.webp)
+
+Heere is the link to the Youtube video going through the map and explaining it in detail: [Castle Library](https://youtu.be/AsEl6PlfReQ)
